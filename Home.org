@@ -1,0 +1,13 @@
+** Database Attributes corresponding to the relational database schema
+
+*** /Change/
+The Change table contains the information of changes.
+|Field Name|Description|
+|id|Unique change id (auto increment)|
+|ch_Id|Combination of project name, branch name and change id|
+|ch_changeId|Change id in Gerrit|
+|ch_project|Project name of change|
+|ch_branch|Branch name of change|
+|ch_authorId|Author of change|
+|ch_createdTime|Timestamp of when change was created|
+|ch status|Review status of change|
