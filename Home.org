@@ -1,6 +1,7 @@
 ** Database Attributes corresponding to the relational database schema
+[[https://github.com/kin-y/miningReviewRepo/blob/gh-pages/images/eer.png]]
 
-*** /Change/
+*** /Change (t_change)/
 The Change table contains the information of changes.
 |Field Name|Description|
 |id|Unique change id (auto increment)|
@@ -10,4 +11,4 @@ The Change table contains the information of changes.
 |ch_branch|Branch name of change|
 |ch_authorId|Author of change|
 |ch_createdTime|Timestamp of when change was created|
-|ch status|Review status of change|
+|ch_status|Review status of change|
