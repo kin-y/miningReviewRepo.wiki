@@ -1,0 +1,17 @@
+1. Xin Yang, Norihiro Yoshida, Raula Gaikovina Kula and Hajimu Iida, "Peer Review Social Network (PeRSoN) in Open Source Projects", IEICE Transactions on Information and Systems, volume E99-D, number 3, March 2016, (to appear).
+
+2. Patanamon Thongtanunam, Chakkrit Tantithamthavorn, Raula Gaikovina Kula, Norihiro Yoshida, Hajimu Iida, and Ken-ichi Matsumoto, "Who Should Review My Code? A File Location-Based Code-Reviewer Recommendation Approach for Modern Code Review", In Proceedings of 22nd International Conference on Software Analysis, Evolution, and Reengineering (SANER 2015), pages 141-150, 2015. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=116)
+
+3. Xin Yang, "Social Network Analysis in Open Source Software Peer Review", In Proceedings of the 22nd ACM SIGSOFT International Symposium on Foundations of Software Engineering (FSE 2014), pages 820-822, 2014. (ACM SRC: 2nd-place of graduate category). [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=109) 
+
+4. Patanamon Thongtanunam, Xin Yang, Norihiro Yoshida, Raula Gaikovina Kula, Ana Erika Camargo Cruz, Kenji Fujiwara, and Hajimu Iida, "Reda: a Web-Based Visualization Tool for Analyzing Modern Code Review Dataset", In Proceedings of the 30th International Conference on Software Maintenance and Evolution (ICSME 2014), pages 605-608, October 2014. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=101)
+
+5. Patanamon Thongtanunam, Raula Gaikovina Kula, Ana Erika Camargo Cruz, Norihiro Yoshida, and Hajimu Iida, "Improving Code Review Effectiveness Through Reviewer Recommendations", In 7th International Workshop on Cooperative and Human Aspects of Software Engineering (CHASE 2014), pages 119-122, 2014. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=94)
+
+6. Kazuki Hamasaki, Raula Gaikovina Kula, Norihiro Yoshida, Ana Erika Camargo Cruz, Kenji Fujiwara, and Hajimu Iida, "Who does what during a Code Review? Datasets of OSS Peer Review Repositories", In Proceedings of the 10th Working Conference on Mining Software Repositories (MSR 2013), May 2013. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=80)
+
+7. Xin Yang, Raula Gaikovina Kula, Camargo Cruz Ana Erika, Norihiro Yoshida, Kazuki Hamasaki, Kenji Fujiwara, and Hajimu Iida, "Understanding OSS Peer Review Roles in Peer Review Social Network (PeRSoN)", In Proceedings of the 19th Asia-Pacific Software Engineering Conference (APSEC 2012), pages 709-712, December 2012. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=68)
+
+8. Raula Gaikovina Kula, Ana Erika Camargo Cruz, Norihiro Yoshida, Kazuki Hamasaki, Kenji Fujiwara, Xin Yang, and Hajimu Iida: "Using Profiling Metrics to Categorise Peer Review Types in the Android Project", Supplemental Proceedings of the IEEE 23rd International Symposium on Software Reliability Engineering (ISSRE 2012), pages 146-151, November 2012. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=70)
+
+9. Kazuki Hamasaki, Kenji Fujiwara, Norihiro Yoshida, Raula Gaikovina Kula, Kyohei Fushida, and Hajimu Iida, "Analysis of Patch Reviews in the Android Open Source Project", The Special Interest Group Technical Reports of IPSJ, Vol.2012-SE-176, No. 12 (2012). [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=56)
