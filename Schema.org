@@ -1,4 +1,4 @@
-** Database Attributes corresponding to the relational database schema
+** Database Schema
 [[https://github.com/kin-y/miningReviewRepo/blob/gh-pages/images/eer.png]]
 
 *** /Change (t_change)/
@@ -50,3 +50,13 @@ The /history/ table records the review comment history. Every review comment can
 |hist_createdTime|Timestamp of when review comment was created|
 |hist_patchSetNum|Revision number that review comment was created for|
 |hist_changeId|Change id that review comment was created for|
+
+*** /File (t_file)/
+The /file/ table contains the files and churn (lines of code that added and deleted) information. One file can be modified in various propose and involved in different revisions and changes.
+
+|Field Name|Description|
+|id|Unique file id in database (auto increment)|
+|f_fileName|The path and name of file|
+|f_linesInserted|Number of inserted lines|
+|f_linesDeleted|Number of deleted lines|
+|f_revisionId|Revision id that file belongs to|
