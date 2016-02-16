@@ -1,0 +1,10 @@
+Welcome to the miningReviewRepo wiki!
+
+*** About the database schema
+See more details about the [[database schema]].
+
+*** How to query
+See our [[query]] example.
+
+*** Related Publications
+See our [[publications]] based on this dataset.
