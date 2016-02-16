@@ -17,7 +17,8 @@ The /change/ table contains the information of changes. In Gerrit, a /change/ re
 *** /Revision (t_revision)/
 The /revision/ table contains the information of revisions, which refer to the patch commit history. Notice that you cannot get people's id from revision table directly, because username and email address are the only information stored in Git. 
 
-|id|Unique revision id in datavbase (auto increment)|
+|Field Name|Description|
+|id|Unique revision id in database (auto increment)|
 |rev_Id|Commit id of revision|
 |rev_subject|Subject of revision|
 |rev_message|Message of revision|
@@ -27,3 +28,25 @@ The /revision/ table contains the information of revisions, which refer to the p
 |rev_committedTime|Timestamp of when revision was committed|
 |rev_patchSetNum|Revision number in change|
 |rev_changeId|Change that the revision belongs to|
+
+*** /People (t_people)/
+The /people/ table contain the developers informations who participate in Gerrit code review. 
+
+|Field Name|Description|
+|id|Unique people id in database (auto increment)|
+|p_authorId|Id of developer in Gerrit|
+|p_authorName|Name of developer in Git|
+|p_email|Email address of developer|
+|p_domain|Domain of email address|
+
+*** /History (t_history)/
+The /history/ table records the review comment history. Every review comment can be mapped to certain change and revision.
+
+|Field Name|Description|
+|id|Unique comment id in database (auto increment)|
+|hist_id|Comment id in UUID form|
+|hist_message|Review comment message|
+|hist_authorId|Author id of review comment|
+|hist_createdTime|Timestamp of when review comment was created|
+|hist_patchSetNum|Revision number that review comment was created for|
+|hist_changeId|Change id that review comment was created for|
