@@ -11,52 +11,53 @@ The /change/ table contains the information of changes. In Gerrit, a /change/ re
 ||ch_project|Project name (repository name) of change|
 ||ch_branch|Branch name of change|
 |Foreign Key|ch_authorId|Author's id of change|
-|ch_createdTime|Timestamp of when change was created|
-|ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
+||ch_createdTime|Timestamp of when change was created|
+||ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
 
 *** /Revision (t_revision)/
 The /revision/ table contains the information of revisions, which refer to the patch commit history. Notice that you cannot get people's id from revision table directly, because username and email address are the only information stored in Git. 
 
-|Field Name|Description|
-|id|Unique revision id in database (auto increment)|
-|rev_Id|Commit id of revision|
-|rev_subject|Subject of revision|
-|rev_message|Message of revision|
-|rev_authorName|Author's name in the revision|
-|rev_createdTime|Timestamp of when revision was created|
-|rev_committerName|Committer's name in the revision|
-|rev_committedTime|Timestamp of when revision was committed|
-|rev_patchSetNum|Revision number in change|
-|rev_changeId|Change that the revision belongs to|
+|PK/FK|Field Name|Description|
+|Primary Key|id|Unique revision id in database (auto increment)|
+||rev_Id|Commit id of revision|
+||rev_subject|Subject of revision|
+||rev_message|Message of revision|
+||rev_authorName|Author's name in the revision|
+||rev_createdTime|Timestamp of when revision was created|
+||rev_committerName|Committer's name in the revision|
+||rev_committedTime|Timestamp of when revision was committed|
+|Primary Key|rev_patchSetNum|Revision number in change|
+|Foreign Key|rev_changeId|Change that the revision belongs to|
 
 *** /People (t_people)/
 The /people/ table contain the developers informations who participate in Gerrit code review. 
 
-|Field Name|Description|
-|id|Unique people id in database (auto increment)|
-|p_authorId|Id of developer in Gerrit|
-|p_authorName|Name of developer in Git|
-|p_email|Email address of developer|
-|p_domain|Domain of email address|
+|PK/FK|Field Name|Description|
+|Primary Key|id|Unique people id in database (auto increment)|
+||p_authorId|Id of developer in Gerrit|
+||p_authorName|Name of developer in Git|
+||p_email|Email address of developer|
+||p_domain|Domain of email address|
 
 *** /History (t_history)/
 The /history/ table records the review comment history. Every review comment can be mapped to certain change and revision.
 
-|Field Name|Description|
-|id|Unique comment id in database (auto increment)|
-|hist_id|Comment id in UUID form|
-|hist_message|Review comment message|
-|hist_authorId|Author id of review comment|
-|hist_createdTime|Timestamp of when review comment was created|
-|hist_patchSetNum|Revision number that review comment was created for|
-|hist_changeId|Change id that review comment was created for|
+|PK/FK|Field Name|Description|
+|Primary Key|id|Unique comment id in database (auto increment)|
+||hist_id|Comment id in UUID form|
+||hist_message|Review comment message|
+|Foreign Key|hist_authorId|Author id of review comment|
+||hist_createdTime|Timestamp of when review comment was created|
+|Foreign Key|hist_patchSetNum|Revision number that review comment was created for|
+|Foreign Key|hist_changeId|Change id that review comment was created for|
 
 *** /File (t_file)/
 The /file/ table contains the files and churn (lines of code that added and deleted) information. One file can be modified in various propose and involved in different revisions and changes.
 
-|Field Name|Description|
-|id|Unique file id in database (auto increment)|
-|f_fileName|The path and name of file|
-|f_linesInserted|Number of inserted lines|
-|f_linesDeleted|Number of deleted lines|
-|f_revisionId|Revision id that file belongs to|
+|PK/FK|Field Name|Description|
+|Primary Key|id|Unique file id in database (auto increment)|
+||f_fileName|The path and name of file|
+||f_linesInserted|Number of inserted lines|
+||f_linesDeleted|Number of deleted lines|
+|Foreign Key|f_revisionId|Revision id that file belongs to|
+
