@@ -1,4 +1,4 @@
-1. Xin Yang, Norihiro Yoshida, Raula Gaikovina Kula and Hajimu Iida, "Peer Review Social Network (PeRSoN) in Open Source Projects", IEICE Transactions on Information and Systems, volume E99-D, number 3, March 2016, (to appear).
+1. Xin Yang, Norihiro Yoshida, Raula Gaikovina Kula and Hajimu Iida, "Peer Review Social Network (PeRSoN) in Open Source Projects", IEICE Transactions on Information and Systems, volume E99-D, number 3, March 2016. [preprint](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=141)
 
 2. Patanamon Thongtanunam, Chakkrit Tantithamthavorn, Raula Gaikovina Kula, Norihiro Yoshida, Hajimu Iida, and Ken-ichi Matsumoto, "Who Should Review My Code? A File Location-Based Code-Reviewer Recommendation Approach for Modern Code Review", In Proceedings of 22nd International Conference on Software Analysis, Evolution, and Reengineering (SANER 2015), pages 141-150, 2015. [pdf](http://sdlab.naist.jp/pman3/pman3.cgi?DOWNLOAD=116)
 
