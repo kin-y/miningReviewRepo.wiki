@@ -61,3 +61,4 @@ The /file/ table contains the files and churn (lines of code that added and dele
 ||f_linesDeleted|Number of deleted lines|
 |Foreign Key|f_revisionId|Revision id that file belongs to|
 
+** How to use
