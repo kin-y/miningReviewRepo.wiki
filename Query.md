@@ -1,4 +1,5 @@
-### Query the number of changes by status (Merged, Abandoned and New)
+### Query the number of changes by status
+Default status in Gerrit includes Merged, Abandoned and New
 
 `SELECT COUNT(*), ch_status FROM gm_openstack.t_change GROUP BY ch_status;`
 
