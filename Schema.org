@@ -4,13 +4,13 @@
 *** /Change (t_change)/
 The /change/ table contains the information of changes. In Gerrit, a /change/ represents a set of patches related to the same topic (e.g., fix a bug or add a new feature). A /change/ is unique, but it can include more than one /revision/, which means the patch author can repeatedly update the change by committing new revisions with the same change-id.
  
-|Field Name|Description|
-|id|Unique id of changes in database (auto increment)|
-|ch_Id|A combination of project name, branch name and change id|
-|ch_changeId|Change id in Gerrit|
-|ch_project|Project name (repository name) of change|
-|ch_branch|Branch name of change|
-|ch_authorId|Author's id of change|
+|PK/FK|Field Name|Description|
+|Primary Key|id|Unique id of changes in database (auto increment)|
+||ch_Id|A combination of project name, branch name and change id|
+||ch_changeId|Change id in Gerrit|
+||ch_project|Project name (repository name) of change|
+||ch_branch|Branch name of change|
+|Foreign Key|ch_authorId|Author's id of change|
 |ch_createdTime|Timestamp of when change was created|
 |ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
 
