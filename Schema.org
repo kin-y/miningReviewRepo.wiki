@@ -2,7 +2,8 @@
 [[https://github.com/kin-y/miningReviewRepo/blob/gh-pages/images/eer.png]]
 
 *** /Change (t_change)/
-The Change table contains the information of changes. 
+The /change/ table contains the information of changes. In Gerrit, a /change/ represents a set of patches related to the same topic (e.g., fix a bug or add a new feature). A /change/ is unique, but it can include more than one /revision/, which means the patch author can repeatedly update the change by committing new revisions with the same change-id.
+ 
 |Field Name|Description|
 |id|Unique id of changes in database (auto increment)|
 |ch_Id|A combination of project name, branch name and change id|
@@ -14,13 +15,15 @@ The Change table contains the information of changes.
 |ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
 
 *** /Revision (t_revision)/
+The /revision/ table contains the information of revisions, which refer to the patch commit history. Notice that you cannot get people's id from revision table directly, because username and email address are the only information stored in Git. 
+
 |id|Unique revision id in datavbase (auto increment)|
 |rev_Id|Commit id of revision|
 |rev_subject|Subject of revision|
 |rev_message|Message of revision|
-|rev_authorName|Author of the revision|
+|rev_authorName|Author's name in the revision|
 |rev_createdTime|Timestamp of when revision was created|
-|rev_committerName|Committer of revision|
+|rev_committerName|Committer's name in the revision|
 |rev_committedTime|Timestamp of when revision was committed|
 |rev_patchSetNum|Revision number in change|
 |rev_changeId|Change that the revision belongs to|
