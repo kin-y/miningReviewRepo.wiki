@@ -1,3 +1,5 @@
+Here are some examples about how to query our database.
+
 ### Query the number of changes by status
 Default status in Gerrit includes Merged, Abandoned and New
 
