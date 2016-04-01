@@ -34,7 +34,9 @@ The /revision/ table contains the information of revisions, which refer to the p
 |Foreign Key|rev_changeId|Change that the revision belongs to|
 
 *** /People (t_people)/
-The /people/ table contain the developers informations who participate in Gerrit code review. 
+The /people/ table contain the developers information who participate in Gerrit code review. 
+We have hashed the names and email of developers using SHA-1 to protect the privacy of developers. 
+However, we remain the domain of email address for each developer.
 
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique people id in database (auto increment)|
