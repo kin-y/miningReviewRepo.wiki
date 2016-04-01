@@ -38,8 +38,8 @@ The /people/ table contain the developers informations who participate in Gerrit
 
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique people id in database (auto increment)|
-||p_authorId|Id of developer in Gerrit|
-||p_authorName|Name of developer in Git|
+||p_id|Id of developer in Gerrit|
+||p_name|Name of developer in Git|
 ||p_email|Email address of developer|
 ||p_domain|Domain of email address|
 
