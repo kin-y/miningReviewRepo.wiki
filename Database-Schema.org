@@ -26,9 +26,9 @@ The /revision/ table contains the information of revisions, which refer to the p
 ||rev_Id|Commit id of revision|
 ||rev_subject|Subject of revision|
 ||rev_message|Message of revision|
-||rev_authorName|Author's name in the revision|
+||rev_authorName|Author's name in the revision (SHA-1)|
 ||rev_createdTime|Timestamp of when revision was created|
-||rev_committerName|Committer's name in the revision|
+||rev_committerName|Committer's name in the revision (SHA-1)|
 ||rev_committedTime|Timestamp of when revision was committed|
 |Primary Key|rev_patchSetNum|Revision number in change|
 |Foreign Key|rev_changeId|Change that the revision belongs to|
@@ -39,8 +39,8 @@ The /people/ table contain the developers informations who participate in Gerrit
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique people id in database (auto increment)|
 ||p_id|Id of developer in Gerrit|
-||p_name|Name of developer in Git|
-||p_email|Email address of developer|
+||p_name|Name of developer in Git (SHA-1)|
+||p_email|Email address of developer (SHA-1)|
 ||p_domain|Domain of email address|
 
 *** /History (t_history)/
