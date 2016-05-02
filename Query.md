@@ -3,7 +3,7 @@ Here are some examples about how to query our database.
 ### Query the number of changes by status
 Default status in Gerrit includes Merged, Abandoned and New
 
-`SELECT COUNT(*), ch_status FROM gm_openstack.t_change GROUP BY ch_status;`
+`SELECT COUNT(*), ch_status FROM t_change GROUP BY ch_status;`
 
 ### Query all the review with -2 vote
 
