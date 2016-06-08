@@ -6,5 +6,8 @@ See more details about the [[database schema]].
 *** How to query
 See our [[query]] example.
 
+*** How to retrieve source code
+See how to [[obtain source code]] or diff from Gerrit code review. 
+
 *** Related Publications
 See our [[publications]] based on this dataset.
