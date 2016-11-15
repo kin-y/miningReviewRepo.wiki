@@ -11,12 +11,16 @@ The /change/ table contains the information of changes. In Gerrit, a /change/ re
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique id of changes in database (auto increment)|
 ||ch_Id|A combination of project name, branch name and change id|
-||ch_changeId|Change id in Gerrit|
+||ch_changeId|Hashed Change id in Gerrit|
+||ch_changeId_num|Interger Change id in Gerrit|
 ||ch_project|Project name (repository name) of change|
 ||ch_branch|Branch name of change|
+||ch_topic|Information of topic|
 |Foreign Key|ch_authorId|Author's id of change|
 ||ch_createdTime|Timestamp of when change was created|
+||ch_updatedTime|Timestamp of when change was updated|
 ||ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
+||ch_mergeable|True if this change is cleanly mergeable, false otherwise|
 
 *** /Revision (t_revision)/
 The /revision/ table contains the information of revisions, which refer to the patch commit history. Notice that you cannot get people's id from revision table directly, because username and email address are the only information stored in Git. 
@@ -40,9 +44,10 @@ However, we remain the domain of email address for each developer.
 
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique people id in database (auto increment)|
-||p_id|Id of developer in Gerrit|
-||p_name|Name of developer in Git (SHA-1)|
-||p_email|Email address of developer (SHA-1)|
+||p_accountid|Id of developer in Gerrit|
+||p_name|Name of developer in Git|
+||p_email|Email address of developer, hashed (SHA-1)|
+||p_userName|username of developer in Git|
 ||p_domain|Domain of email address|
 
 *** /History (t_history)/
