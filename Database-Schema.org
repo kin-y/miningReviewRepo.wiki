@@ -12,11 +12,11 @@ The /change/ table contains the information of changes. In Gerrit, a /change/ re
 |Primary Key|id|Unique id of changes in database (auto increment)|
 ||ch_Id|A combination of project name, branch name and change id|
 ||ch_changeId|Hashed Change id in Gerrit|
-||ch_changeId_num|Interger Change id in Gerrit|
+||ch_changeIdNum|Interger Change id in Gerrit|
 ||ch_project|Project name (repository name) of change|
 ||ch_branch|Branch name of change|
 ||ch_topic|Information of topic|
-|Foreign Key|ch_authorId|Author's id of change|
+|Foreign Key|ch_authorAccountId|Author's account id of change|
 ||ch_createdTime|Timestamp of when change was created|
 ||ch_updatedTime|Timestamp of when change was updated|
 ||ch_status|Review status of change, i.e., NEW, MERGED and ABANDONED|
@@ -30,10 +30,14 @@ The /revision/ table contains the information of revisions, which refer to the p
 ||rev_Id|Commit id of revision|
 ||rev_subject|Subject of revision|
 ||rev_message|Message of revision|
-||rev_authorName|Author's name in the revision (SHA-1)|
+||rev_authorUsername|Author's name in the revision (SHA-1)|
 ||rev_createdTime|Timestamp of when revision was created|
-||rev_committerName|Committer's name in the revision (SHA-1)|
+||rev_committerUsername|Committer's name in the revision (SHA-1)|
 ||rev_committedTime|Timestamp of when revision was committed|
+||rev_git|Git url to fetch the source code|
+||rev_gitRef|Git ref to fetch the source code|
+||rev_http|Anonymous http url to fetch the source code|
+||rev_httpRef|Anonymous http ref to fetch the source code|
 |Primary Key|rev_patchSetNum|Revision number in change|
 |Foreign Key|rev_changeId|Change that the revision belongs to|
 
@@ -44,7 +48,7 @@ However, we remain the domain of email address for each developer.
 
 |PK/FK|Field Name|Description|
 |Primary Key|id|Unique people id in database (auto increment)|
-||p_accountid|Id of developer in Gerrit|
+||p_accountid|Account Id of developer in Gerrit|
 ||p_name|Name of developer in Git|
 ||p_email|Email address of developer, hashed (SHA-1)|
 ||p_userName|username of developer in Git|
@@ -57,7 +61,7 @@ The /history/ table records the review comment history. Every review comment can
 |Primary Key|id|Unique comment id in database (auto increment)|
 ||hist_id|Comment id in UUID form|
 ||hist_message|Review comment message|
-|Foreign Key|hist_authorId|Author id of review comment|
+|Foreign Key|hist_authorAccountId|Author account id of review comment|
 ||hist_createdTime|Timestamp of when review comment was created|
 |Foreign Key|hist_patchSetNum|Revision number that review comment was created for|
 |Foreign Key|hist_changeId|Change id that review comment was created for|
