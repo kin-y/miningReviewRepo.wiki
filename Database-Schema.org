@@ -12,7 +12,7 @@ The /change/ table contains the information of changes. In Gerrit, a /change/ re
 |Primary Key|id|Unique id of changes in database (auto increment)|
 ||ch_Id|A combination of project name, branch name and change id|
 ||ch_changeId|Hashed Change id in Gerrit|
-||ch_changeIdNum|Interger Change id in Gerrit|
+||ch_changeIdNum|Numeric Change id in Gerrit|
 ||ch_project|Project name (repository name) of change|
 ||ch_branch|Branch name of change|
 ||ch_topic|Information of topic|
