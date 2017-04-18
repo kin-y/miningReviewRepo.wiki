@@ -1,7 +1,3 @@
-** Schema
-Here is the schema of our code review database.
-[[https://github.com/kin-y/miningReviewRepo/blob/gh-pages/images/eer.png]]
-
 ** Details of Tables
 Here we introduce the fields of each table. 
 
