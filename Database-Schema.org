@@ -34,7 +34,7 @@ The /revision/ table contains the information of revisions, which refer to the p
 ||rev_gitRef|Git ref to fetch the source code|
 ||rev_http|Anonymous http url to fetch the source code|
 ||rev_httpRef|Anonymous http ref to fetch the source code|
-|Primary Key|rev_patchSetNum|Revision number in change|
+|Foreign Key|rev_patchSetNum|Revision number in change|
 |Foreign Key|rev_changeId|Change that the revision belongs to|
 
 *** /People (t_people)/
@@ -43,8 +43,8 @@ We have hashed the names and email of developers using SHA-1 to protect the priv
 However, we remain the domain of email address for each developer.
 
 |PK/FK|Field Name|Description|
-|Primary Key|id|Unique people id in database (auto increment)|
-||p_accountId|Account Id of developer in Gerrit|
+||id|Unique people id in database (auto increment)|
+|Primary Key|p_accountId|Account Id of developer in Gerrit|
 ||p_name|Name of developer in Git|
 ||p_email|Email address of developer, hashed (SHA-1)|
 ||p_userName|username of developer in Git|
